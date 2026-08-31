@@ -35,6 +35,10 @@ Files: vendor/golang.org/x/sys/*
 Copyright: 2009 The Go Authors
 License: BSD-3-Clause
 
+Files: vendor/gopkg.in/yaml.v3/*
+Copyright: 2011-2019 Canonical Ltd
+License: Apache-2.0
+
 Files: vendor/gopkg.in/yaml.v3/apic.go
  vendor/gopkg.in/yaml.v3/emitterc.go
  vendor/gopkg.in/yaml.v3/parserc.go
@@ -45,10 +49,6 @@ Files: vendor/gopkg.in/yaml.v3/apic.go
  vendor/gopkg.in/yaml.v3/yamlprivateh.go
 Copyright: 2006-2011 Kirill Simonov
 License: MIT
-
-Files: vendor/gopkg.in/yaml.v3/*
-Copyright: 2011-2019 Canonical Ltd
-License: Apache-2.0
 
 License: MIT
  The MIT License (MIT)
