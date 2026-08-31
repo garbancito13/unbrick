@@ -1,0 +1,23 @@
+Source: unbrick
+Section: admin
+Priority: optional
+Maintainer: Joel Orón Valiente <moded3v@gmail.com>
+Build-Depends: debhelper-compat (= 13),
+               golang-go (>= 2:1.21~),
+Standards-Version: 4.6.2
+Homepage: https://github.com/garbancito13/unbrick
+Rules-Requires-Root: no
+
+Package: unbrick
+Architecture: any
+Depends: ${misc:Depends},
+         dpkg,
+         apt,
+         systemd,
+Description: system state snapshot/diff/restore tool
+ unbrick is a lightweight "git status for your whole system": it snapshots
+ installed packages, enabled systemd services, and the hashes of tracked
+ config files, then lets you diff or restore against a saved snapshot.
+ .
+ It requires no filesystem-level snapshotting (no Btrfs or LVM needed) —
+ just cheap, fast comparisons backed by dpkg, apt, and systemctl.

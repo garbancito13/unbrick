@@ -1,0 +1,11 @@
+/build/
+/unbrick
+debian/.gocache/
+debian/unbrick/
+debian/.debhelper/
+debian/*.substvars
+debian/*.debhelper.log
+debian/files
+*.deb
+*.buildinfo
+*.changes

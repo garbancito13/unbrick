@@ -1,0 +1,28 @@
+#!/usr/bin/make -f
+
+export DH_VERBOSE = 1
+export GOCACHE = $(CURDIR)/debian/.gocache
+export GOFLAGS = -mod=vendor
+export GO111MODULE = on
+export CGO_ENABLED = 0
+
+# Plain dh sequence (not dh-golang's --buildsystem=golang) — this is a
+# single standalone binary built from a vendored module tree, not a
+# library other Debian packages import, so dh-golang's GOPATH-layout
+# machinery would add complexity without buying anything here.
+%:
+	dh $@
+
+override_dh_auto_build:
+	go build -trimpath -ldflags="-s -w -X main.version=$(shell dpkg-parsechangelog -SVersion)" \
+		-o build/unbrick .
+
+override_dh_auto_test:
+	go test ./...
+
+override_dh_auto_install:
+	install -D -m 0755 build/unbrick debian/unbrick/usr/bin/unbrick
+
+override_dh_auto_clean:
+	dh_auto_clean
+	rm -rf build debian/.gocache

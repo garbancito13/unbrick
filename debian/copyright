@@ -1,0 +1,36 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: unbrick
+Source: https://github.com/garbancito13/unbrick
+
+Files: *
+Copyright: 2026 Joel Orón Valiente <moded3v@gmail.com>
+License: MIT
+Comment: Placeholder license — pick whatever you actually want to ship
+ under and update this file plus LICENSE accordingly before uploading.
+
+Files: vendor/*
+Copyright: various (see each vendored module's own LICENSE under vendor/)
+License: BSD-3-clause and MIT
+Comment: cobra, pflag, mousetrap: BSD-3-clause; fatih/color, mattn/go-colorable,
+ mattn/go-isatty: MIT; golang.org/x/sys: BSD-3-clause; yaml.v3: MIT and Apache-2.0.
+ A real upload should enumerate these individually rather than summarizing.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+ THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+ OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
