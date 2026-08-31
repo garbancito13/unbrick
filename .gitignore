@@ -2,11 +2,16 @@
 /unbrick
 /debian/unbrick.1
 debian/.gocache/
+debian/.gopath/
 debian/unbrick/
 debian/.debhelper/
+debian/debhelper-build-stamp
 debian/*.substvars
 debian/*.debhelper.log
 debian/files
 *.deb
 *.buildinfo
 *.changes
+*.dsc
+*.orig.tar.gz
+*.debian.tar.*

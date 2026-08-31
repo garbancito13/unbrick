@@ -1,4 +1,12 @@
-unbrick (0.1.0-1) UNRELEASED; urgency=medium
+unbrick (0.1.1-1) unstable; urgency=medium
+
+  * Build against Debian's own golang-*-dev packages (cobra, fatih/color,
+    yaml.v3) instead of a vendored copy; drop vendor/.
+  * debian/copyright: drop the now-unneeded vendored-dependency stanzas.
+
+ -- Joel Orón Valiente <moded3v@gmail.com>  Mon, 31 Aug 2026 16:42:12 +0200
+
+unbrick (0.1.0-1) unstable; urgency=medium
 
   * Initial packaging.
 

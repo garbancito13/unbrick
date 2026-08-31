@@ -2,30 +2,42 @@
 
 export DH_VERBOSE = 1
 export GOCACHE = $(CURDIR)/debian/.gocache
-export GOFLAGS = -mod=vendor
-export GO111MODULE = on
+export GO111MODULE = off
 export CGO_ENABLED = 0
 
-# Plain dh sequence (not dh-golang's --buildsystem=golang) — this is a
-# single standalone binary built from a vendored module tree, not a
-# library other Debian packages import, so dh-golang's GOPATH-layout
-# machinery would add complexity without buying anything here.
+# Built against Debian's own golang-*-dev packages (see Build-Depends)
+# rather than a vendored module tree. GO111MODULE=off makes the toolchain
+# resolve imports from GOPATH instead of go.mod/go.sum: our own source is
+# symlinked into a throwaway GOPATH at its module import path, and
+# /usr/share/gocode (where golang-*-dev packages install their sources)
+# is appended so every dependency resolves from the archive.
+IMPORT_PATH := github.com/garbancito13/unbrick
+GOPATH_DIR  := $(CURDIR)/debian/.gopath
+BUILD_SRC   := $(GOPATH_DIR)/src/$(IMPORT_PATH)
+export GOPATH = $(GOPATH_DIR):/usr/share/gocode
+
 %:
 	dh $@
 
+override_dh_auto_configure:
+	mkdir -p $(dir $(BUILD_SRC))
+	rm -rf $(BUILD_SRC)
+	ln -s $(CURDIR) $(BUILD_SRC)
+
 override_dh_auto_build:
-	go build -trimpath -ldflags="-s -w -X main.version=$(shell dpkg-parsechangelog -SVersion)" \
-		-o build/unbrick .
+	cd $(BUILD_SRC) && go build -trimpath \
+		-ldflags="-s -w -X main.version=$(shell dpkg-parsechangelog -SVersion)" \
+		-o $(CURDIR)/build/unbrick .
 	help2man --no-info --name="system state snapshot/diff/restore tool" \
 		--version-string="unbrick $(shell dpkg-parsechangelog -SVersion)" \
 		build/unbrick > debian/unbrick.1
 
 override_dh_auto_test:
-	go test ./...
+	cd $(BUILD_SRC) && go test ./...
 
 override_dh_auto_install:
 	install -D -m 0755 build/unbrick debian/unbrick/usr/bin/unbrick
 
 override_dh_auto_clean:
 	dh_auto_clean
-	rm -rf build debian/.gocache debian/unbrick.1
+	rm -rf build debian/.gocache debian/.gopath debian/unbrick.1

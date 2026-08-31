@@ -4,10 +4,14 @@ Maintainer: Joel Orón Valiente <moded3v@gmail.com>
 Build-Depends: debhelper-compat (= 13),
                golang-go (>= 2:1.21~),
                help2man,
+               golang-github-spf13-cobra-dev,
+               golang-github-fatih-color-dev,
+               golang-gopkg-yaml.v3-dev,
 Standards-Version: 4.7.3
 Homepage: https://github.com/garbancito13/unbrick
 Vcs-Browser: https://github.com/garbancito13/unbrick
 Vcs-Git: https://github.com/garbancito13/unbrick.git
+XS-Go-Import-Path: github.com/garbancito13/unbrick
 
 Package: unbrick
 Architecture: any
@@ -19,5 +23,5 @@ Description: system state snapshot/diff/restore tool
  installed packages, enabled systemd services, and the hashes of tracked
  config files, then lets you diff or restore against a saved snapshot.
  .
- It requires no filesystem-level snapshotting (no Btrfs or LVM needed) —
+ It requires no filesystem-level snapshotting (no Btrfs or LVM needed) -
  just cheap, fast comparisons backed by dpkg, apt, and systemctl.

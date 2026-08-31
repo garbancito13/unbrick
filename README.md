@@ -16,14 +16,17 @@ go install github.com/garbancito13/unbrick@latest
 ### Build a .deb
 
 ```sh
-sudo apt install build-essential debhelper golang-go
+sudo apt build-dep .   # or: sudo mk-build-deps -i debian/control
 dpkg-buildpackage -us -uc -b
-sudo dpkg -i ../unbrick_*.deb
+sudo apt install ../unbrick_*.deb
 ```
 
-The `debian/` packaging vendors its Go module dependencies (`vendor/`), so
-the build works offline — no network access needed during
-`dpkg-buildpackage`.
+The `debian/` packaging builds against Debian's own `golang-*-dev` packages
+(cobra, fatih/color, yaml.v3, and their own transitive dependencies) rather
+than a vendored copy, via `GO111MODULE=off` and a GOPATH that layers this
+source over `/usr/share/gocode`. Plain `go build ./...` outside of Debian
+packaging still uses `go.mod`/`go.sum` as normal (fetching over the module
+proxy the first time, same as any other Go project).
 
 ## Quick start
 
