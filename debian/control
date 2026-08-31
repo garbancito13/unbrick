@@ -4,14 +4,16 @@ Priority: optional
 Maintainer: Joel Orón Valiente <moded3v@gmail.com>
 Build-Depends: debhelper-compat (= 13),
                golang-go (>= 2:1.21~),
-Standards-Version: 4.6.2
+               help2man,
+Standards-Version: 4.7.4.1
 Homepage: https://github.com/garbancito13/unbrick
+Vcs-Browser: https://github.com/garbancito13/unbrick
+Vcs-Git: https://github.com/garbancito13/unbrick.git
 Rules-Requires-Root: no
 
 Package: unbrick
 Architecture: any
 Depends: ${misc:Depends},
-         dpkg,
          apt,
          systemd,
 Description: system state snapshot/diff/restore tool

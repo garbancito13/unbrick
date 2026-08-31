@@ -16,6 +16,9 @@ export CGO_ENABLED = 0
 override_dh_auto_build:
 	go build -trimpath -ldflags="-s -w -X main.version=$(shell dpkg-parsechangelog -SVersion)" \
 		-o build/unbrick .
+	help2man --no-info --name="system state snapshot/diff/restore tool" \
+		--version-string="unbrick $(shell dpkg-parsechangelog -SVersion)" \
+		build/unbrick > debian/unbrick.1
 
 override_dh_auto_test:
 	go test ./...
@@ -25,4 +28,4 @@ override_dh_auto_install:
 
 override_dh_auto_clean:
 	dh_auto_clean
-	rm -rf build debian/.gocache
+	rm -rf build debian/.gocache debian/unbrick.1

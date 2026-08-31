@@ -1,5 +1,6 @@
 /build/
 /unbrick
+/debian/unbrick.1
 debian/.gocache/
 debian/unbrick/
 debian/.debhelper/

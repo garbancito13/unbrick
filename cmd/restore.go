@@ -29,7 +29,7 @@ snapshot's state, then asks for confirmation before touching anything.
 
 Packages: missing ones are installed (pinned to the snapshot's version where
 possible); packages present now but absent from the snapshot are listed and
-require confirmation before removal — never removed automatically.
+require confirmation before removal - never removed automatically.
 
 Configs: for each changed or missing tracked file you choose restore, skip,
 or diff, one file at a time. The current version is always backed up to
@@ -37,7 +37,7 @@ or diff, one file at a time. The current version is always backed up to
 
 Services: re-enables/disables systemd units to match the snapshot.
 
-Package installs/removals and service changes need root — run restore
+Package installs/removals and service changes need root - run restore
 itself with sudo, or just review the plan with --dry-run first.`,
 	Args: cobra.MaximumNArgs(1),
 	RunE: runRestore,

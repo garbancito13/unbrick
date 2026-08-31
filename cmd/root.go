@@ -12,12 +12,12 @@ var verbose bool
 
 var rootCmd = &cobra.Command{
 	Use:     "unbrick",
-	Short:   "System state snapshot/diff/restore for Debian/Ubuntu — git status for your whole system",
+	Short:   "System state snapshot/diff/restore for Debian/Ubuntu - git status for your whole system",
 	Version: "dev",
 	Long: `unbrick tracks what changed on your system: installed packages, enabled
 systemd services, and the contents of config files you care about.
 
-It never touches the filesystem beyond ~/.unbrick — no Btrfs/LVM snapshots
+It never touches the filesystem beyond ~/.unbrick - no Btrfs/LVM snapshots
 required, just cheap, fast state comparisons.`,
 	SilenceUsage: true,
 }

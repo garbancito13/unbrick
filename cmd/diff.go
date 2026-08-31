@@ -26,7 +26,7 @@ state. Pass a snapshot ID to diff that snapshot against live state instead,
 or add --against to compare two stored snapshots without touching live
 state at all.
 
-diff never modifies anything — it's purely read-only.`,
+diff never modifies anything - it's purely read-only.`,
 	Args: cobra.MaximumNArgs(1),
 	RunE: runDiff,
 }

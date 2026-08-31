@@ -1,0 +1,4 @@
+# unbrick is intentionally a statically-linked Go binary (CGO_ENABLED=0):
+# that's the normal, idiomatic way to ship a Go CLI tool, not a packaging
+# defect - there's no dynamic library it should be linking against instead.
+statically-linked-binary
