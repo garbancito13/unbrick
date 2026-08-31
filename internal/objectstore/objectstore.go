@@ -22,7 +22,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/garbancito13/unbrick/internal/config"
+	"github.com/jolynini/unbrick/internal/config"
 )
 
 // dir returns ~/.unbrick/objects, creating it if necessary.

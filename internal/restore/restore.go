@@ -16,10 +16,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/garbancito13/unbrick/internal/config"
-	"github.com/garbancito13/unbrick/internal/diffengine"
-	"github.com/garbancito13/unbrick/internal/objectstore"
-	"github.com/garbancito13/unbrick/internal/snapshot"
+	"github.com/jolynini/unbrick/internal/config"
+	"github.com/jolynini/unbrick/internal/diffengine"
+	"github.com/jolynini/unbrick/internal/objectstore"
+	"github.com/jolynini/unbrick/internal/snapshot"
 )
 
 // Category selects which parts of a plan to act on, via --only.

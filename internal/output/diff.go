@@ -9,7 +9,7 @@ import (
 
 	"github.com/fatih/color"
 
-	"github.com/garbancito13/unbrick/internal/diffengine"
+	"github.com/jolynini/unbrick/internal/diffengine"
 )
 
 var (

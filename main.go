@@ -2,7 +2,7 @@
 // for Debian/Ubuntu systems.
 package main
 
-import "github.com/garbancito13/unbrick/cmd"
+import "github.com/jolynini/unbrick/cmd"
 
 // version is overridden at build time via:
 //

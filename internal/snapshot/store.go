@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/garbancito13/unbrick/internal/config"
+	"github.com/jolynini/unbrick/internal/config"
 )
 
 const timestampFormat = "20060102-150405"

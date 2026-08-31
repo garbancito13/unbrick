@@ -7,7 +7,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/garbancito13/unbrick/internal/snapshot"
+	"github.com/jolynini/unbrick/internal/snapshot"
 )
 
 var showJSON bool

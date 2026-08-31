@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: unbrick
-Source: https://github.com/garbancito13/unbrick
+Source: https://github.com/jolynini/unbrick
 
 Files: *
 Copyright: 2026 Joel Orón Valiente <moded3v@gmail.com>

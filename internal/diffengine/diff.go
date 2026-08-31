@@ -6,7 +6,7 @@ package diffengine
 import (
 	"sort"
 
-	"github.com/garbancito13/unbrick/internal/snapshot"
+	"github.com/jolynini/unbrick/internal/snapshot"
 )
 
 // PackageChange is a package whose version differs between the two states.

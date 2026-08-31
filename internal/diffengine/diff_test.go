@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/garbancito13/unbrick/internal/snapshot"
+	"github.com/jolynini/unbrick/internal/snapshot"
 )
 
 func mustFind[T any](t *testing.T, items []T, match func(T) bool) T {

@@ -9,10 +9,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/garbancito13/unbrick/internal/config"
-	"github.com/garbancito13/unbrick/internal/output"
-	"github.com/garbancito13/unbrick/internal/restore"
-	"github.com/garbancito13/unbrick/internal/snapshot"
+	"github.com/jolynini/unbrick/internal/config"
+	"github.com/jolynini/unbrick/internal/output"
+	"github.com/jolynini/unbrick/internal/restore"
+	"github.com/jolynini/unbrick/internal/snapshot"
 )
 
 var (

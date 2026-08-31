@@ -14,9 +14,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/garbancito13/unbrick/internal/config"
-	"github.com/garbancito13/unbrick/internal/ignore"
-	"github.com/garbancito13/unbrick/internal/objectstore"
+	"github.com/jolynini/unbrick/internal/config"
+	"github.com/jolynini/unbrick/internal/ignore"
+	"github.com/jolynini/unbrick/internal/objectstore"
 )
 
 // CapturePackages runs `dpkg -l` and parses installed packages into

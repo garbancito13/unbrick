@@ -1,4 +1,4 @@
-module github.com/garbancito13/unbrick
+module github.com/jolynini/unbrick
 
 go 1.27.0
 

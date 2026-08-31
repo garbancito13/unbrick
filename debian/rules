@@ -11,7 +11,7 @@ export CGO_ENABLED = 0
 # symlinked into a throwaway GOPATH at its module import path, and
 # /usr/share/gocode (where golang-*-dev packages install their sources)
 # is appended so every dependency resolves from the archive.
-IMPORT_PATH := github.com/garbancito13/unbrick
+IMPORT_PATH := github.com/jolynini/unbrick
 GOPATH_DIR  := $(CURDIR)/debian/.gopath
 BUILD_SRC   := $(GOPATH_DIR)/src/$(IMPORT_PATH)
 export GOPATH = $(GOPATH_DIR):/usr/share/gocode

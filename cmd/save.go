@@ -6,8 +6,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/garbancito13/unbrick/internal/config"
-	"github.com/garbancito13/unbrick/internal/snapshot"
+	"github.com/jolynini/unbrick/internal/config"
+	"github.com/jolynini/unbrick/internal/snapshot"
 )
 
 var saveLabel string

@@ -10,7 +10,7 @@ and fast, with no Btrfs/LVM filesystem snapshotting required.
 ### From source
 
 ```sh
-go install github.com/garbancito13/unbrick@latest
+go install github.com/jolynini/unbrick@latest
 ```
 
 ### Build a .deb

@@ -8,10 +8,10 @@ Build-Depends: debhelper-compat (= 13),
                golang-github-fatih-color-dev,
                golang-gopkg-yaml.v3-dev,
 Standards-Version: 4.7.3
-Homepage: https://github.com/garbancito13/unbrick
-Vcs-Browser: https://github.com/garbancito13/unbrick
-Vcs-Git: https://github.com/garbancito13/unbrick.git
-XS-Go-Import-Path: github.com/garbancito13/unbrick
+Homepage: https://github.com/jolynini/unbrick
+Vcs-Browser: https://github.com/jolynini/unbrick
+Vcs-Git: https://github.com/jolynini/unbrick.git
+XS-Go-Import-Path: github.com/jolynini/unbrick
 
 Package: unbrick
 Architecture: any
